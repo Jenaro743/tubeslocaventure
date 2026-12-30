@@ -1,0 +1,40 @@
+Third-party photos bundled with Locaventure
+
+The following photos are resized Wikimedia Commons thumbnails. Each is
+licensed under Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0).
+Attribution and license links are included below.
+
+curug_cikondang.jpg
+  "Cikondang Waterfall in Cianjur.jpg" by Ocyid X
+  https://commons.wikimedia.org/wiki/File:Cikondang_Waterfall_in_Cianjur.jpg
+  https://creativecommons.org/licenses/by-sa/4.0/
+
+curug_citambur.jpg
+  "Curug Citambur Cianjur 10.jpg" by Cep Budhi Darma
+  https://commons.wikimedia.org/wiki/File:Curug_Citambur_Cianjur_10.jpg
+  https://creativecommons.org/licenses/by-sa/4.0/
+
+taman_bunga_nusantara.jpg
+  "Anthurium sp.-bunga-A2613.jpg" by A2613
+  https://commons.wikimedia.org/wiki/File:Anthurium_sp.-bunga-A2613.jpg
+  https://creativecommons.org/licenses/by-sa/4.0/
+
+kebun_raya_cibodas.jpg
+  "Kebun Raya Cibodas-Raflinoer32.jpg" by Raflinoer32
+  https://commons.wikimedia.org/wiki/File:Kebun_Raya_Cibodas-Raflinoer32.jpg
+  https://creativecommons.org/licenses/by-sa/4.0/
+
+waduk_cirata.jpg
+  "Sunset di Waduk Cirata, Jawa Barat.jpg" by Annisa 48
+  https://commons.wikimedia.org/wiki/File:Sunset_di_Waduk_Cirata,_Jawa_Barat.jpg
+  https://creativecommons.org/licenses/by-sa/4.0/
+
+Custom illustrations made for this app:
+  pantai_apra.jpg
+  karang_potong_ocean_view.jpg
+
+Pre-existing project assets whose original source details were not recorded:
+  curug_cibeureum.jpg
+  gunung_padang.jpg
+  pantai_jayanti.jpg
+  pantai_sereg.jpg
